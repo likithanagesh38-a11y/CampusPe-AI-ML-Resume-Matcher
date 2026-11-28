@@ -245,4 +245,4 @@ This project is an experimental resume-matching system. Its predictions should s
 
 ## 13. Author
 
-Developed as part of an AI/ML internship technical assignment.
+Likitha Nagesh Moger
